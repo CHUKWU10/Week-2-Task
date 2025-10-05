@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Webpage Assignment</title>
+  </head>
+  <body>
+    <!-- Header section -->
+    <header>
+      <h1>Welcome to My Webpage</h1>
+      <p>
+        This is a simple webpage created as part of a web development assignment
+      </p>
+    </header>
+
+    <!-- Main content -->
+    <main>
+      <!-- Personal Information -->
+      <section>
+        <h2>Personal Information</h2>
+        <img
+          src="./image/Generated Image October 05, 2025 - 3_00AM.png"
+          alt="My profile image"
+          height="500px"
+        />
+
+        <article>
+          <h3>About Me</h3>
+          <p><strong>Name:</strong> Okorie Chukwubueze Immanuel</p>
+          <p>
+            <strong>Hobby:</strong> Playing the keyboard, solving maths problems
+            and coding
+          </p>
+          <p><strong>Favorite Music:</strong>Gospel Worship</p>
+
+          <p>
+            I am in the web development field because i believe the web is the
+            <mark>Future of innovation and opportunities</mark>
+            I want to create useful, impactful and problem-solving digital
+            solutions.
+          </p>
+        </article>
+
+        <!-- Video -->
+        <article>
+          <h3>My favorite Video</h3>
+          <video width="100%" height="500px" controls loop>
+            <source
+              src="./video/Unbroken - Motivational Video.mp4"
+              type="video/mp4"
+            />
+            Your browser does not support the video tag.
+          </video>
+        </article>
+
+        <!-- Audio -->
+        <article>
+          <h3>My Favorite Audio</h3>
+          <audio controls>
+            <source
+              src="./audio/Wale-The-Motivation-B-Right-(TrendyBeatz.com).mp3"
+              type="audio/mp3"
+            />
+            Your browser does not support the audio element.
+          </audio>
+        </article>
+
+        <figure>
+          <img
+            src="./image/Kuroko.jpeg"
+            alt="Image of a kuroko basket"
+            height="500px"
+          />
+          <figcaption>My Favorite Image</figcaption>
+        </figure>
+
+        <!-- Aside Section -->
+        <aside>
+          <h4>Fun Fact</h4>
+          <p>
+            I love teaching and helping people overcome their fear of
+            mathematics.
+          </p>
+        </aside>
+
+        <details>
+          <summary>Click to know More About Me</summary>
+          <p>
+            I am a creative person who loves technology, music and education. My
+            passion is to build impactful digital solutions that make a
+            difference in people's lives.
+          </p>
+        </details>
+
+        <!-- Google Map Using Iframe -->
+        <h3>My Favorite City</h3>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d253692.03532264926!2d3.1983612469312805!3d6.529508553824964!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x103b9228fa2a3999%3A0xd7a8324bddbba1f0!2sIkeja%2C%20Lagos!5e0!3m2!1sen!2sng!4v1759694766533!5m2!1sen!2sng" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </section>
+
+      <!-- Contact Form Section -->
+      <section>
+        <h2>Contact Me</h2>
+        <form action="">
+          <!-- Name -->
+          <label for="name">Name:</label>
+          <input type="text" name="name" id="name" required /> <br /><br />
+
+          <!-- Email -->
+          <label for="email">Email:</label>
+          <input type="email" name="email" id="email" required /> <br /><br />
+
+          <!-- Phone -->
+          <label for="phone">Phone Number</label>
+          <input type="phone" name="phone" id="phone" required /> <br /><br />
+
+          <!-- Gender -->
+          <label for="gender">Gender:</label>
+          <input type="radio" name="gender" id="male" value="male" /> Male
+          <input type="radio" name="gender" id="female" value="female" /> Female
+          <input type="radio" name="gender" id="other" value="other" /> Other
+
+          <br />
+          <br />
+          <!--Country -->
+          <label for="country">Country</label> <br />
+          <select name="country" id="country" required>
+            <option value="">Select Your Country</option>
+            <option value="Nigeria">Nigeria</option>
+            <option value="Ghana">Ghana</option>
+            <option value="Kenya">Kenya</option>
+            <option value="Usa">Usa</option>
+            <option value="South Africa">South Africa</option>
+            <option value="Canada">Canada</option>
+            <option value="United Kingdom">United Kingdom</option>
+          </select>
+          <br /><br />
+
+          <!-- Note -->
+          <label for="note">Note / Message:</label>
+          <textarea name="note" id="note" rows="20" cols="70"></textarea>
+          <br /><br />
+
+          <!-- submit -->
+          <input type="submit" value="submit" />
+        </form>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <p>&copy; 2025 Okorie Chukwubueze Immanuel, Genesys Upskill</p>
+    </footer>
+  </body>
+</html>
